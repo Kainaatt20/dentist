@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talk to Aura - AI Dentist</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar (Duplicated for consistency) -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa-solid fa-tooth fa-lg"></i> Dent<span>AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="ai-dentist.html">Talk to AI</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="contact.html" class="btn btn-primary-custom">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- AI Interaction Section -->
+    <section class="py-5 bg-light min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="row mb-4">
+                        <div class="col-lg-6" data-aos="fade-right">
+                            <h1 class="fw-bold display-5 mb-3">Hello, I'm <span style="color: var(--secondary-color);">Aura</span>.</h1>
+                            <h3 class="fw-light mb-4">Your personal dental health assistant.</h3>
+                            <p class="lead text-muted mb-4">I can help triage your pain, explain procedures, give cost estimates, or book your visit. Just tell me what's wrong.</p>
+                            
+                            <div class="d-none d-lg-block">
+                                <h5 class="fw-bold mb-3">Try asking:</h5>
+                                <ul class="list-unstyled text-muted">
+                                    <li class="mb-2"><i class="fas fa-comment-medical text-info me-2"></i> "I have a sharp pain in my back tooth."</li>
+                                    <li class="mb-2"><i class="fas fa-comment-dollar text-info me-2"></i> "How much is a whitening session?"</li>
+                                    <li class="mb-2"><i class="fas fa-calendar-check text-info me-2"></i> "Is there an opening on Friday?"</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <div class="ai-interface">
+                                <div class="ai-header">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="ai-avatar">
+                                            <img src="https://robohash.org/AuraDentist?set=set4&bgset=bg1" alt="AI" class="w-100 h-100 rounded-circle">
+                                        </div>
+                                        <div>
+                                            <h5 class="mb-0">Aura AI</h5>
+                                            <small class="opacity-75">Online | Context-Aware</small>
+                                        </div>
+                                    </div>
+                                    <div class="ai-status">Ready</div>
+                                </div>
+                                
+                                <div id="chat-box" class="chat-area">
+                                    <div class="message msg-ai">
+                                        Hello! I noticed you visited our AI consultation page. Are you experiencing any pain or discomfort today, or are you looking for cosmetic improvements?
+                                    </div>
+                                </div>
+                                
+                                <div class="input-area">
+                                    <button id="mic-btn" class="mic-btn shadow-sm" title="Press to Speak">
+                                        <i class="fas fa-microphone"></i>
+                                    </button>
+                                    <input type="text" id="user-input" class="form-control form-control-lg border-0 bg-light" placeholder="Type a message or press mic...">
+                                    <button id="send-btn" class="btn btn-light text-primary"><i class="fas fa-paper-plane fa-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row pb-5">
+                <div class="col-lg-4 mb-4">
+                    <a class="navbar-brand text-white mb-3 d-block" href="#">
+                        <i class="fa-solid fa-tooth text-light"></i> Dent<span class="text-info">AI</span>
+                    </a>
+                    <p class="text-secondary">Pioneering the future of dental healthcare.</p>
+                </div>
+                <!-- ... (Footer content similar to index) ... -->
+                 <div class="col-12 text-center text-secondary">
+                    &copy; 2026 DentAI Clinic.
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

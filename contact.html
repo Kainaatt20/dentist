@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - DentAI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa-solid fa-tooth fa-lg"></i> Dent<span>AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ai-dentist.html">Talk to AI</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="contact.html" class="btn btn-primary-custom">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-lg-5 mb-5" data-aos="fade-right">
+                    <h2 class="fw-bold mb-4">Get in Touch</h2>
+                    <p class="text-muted mb-5">Have questions? Our AI is available 24/7, but our human team is also here to help during business hours.</p>
+                    
+                    <div class="contact-info-box float-anim">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1 fw-bold">Location</h5>
+                            <p class="mb-0 text-muted">123 Innovation Dr, Tech City</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-box float-anim" style="animation-delay: 0.5s;">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1 fw-bold">Phone</h5>
+                            <p class="mb-0 text-muted">+1 (800) DENT-AI-1</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-box float-anim" style="animation-delay: 1s;">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1 fw-bold">Email</h5>
+                            <p class="mb-0 text-muted">care@dentai.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="bg-white p-5 rounded-4 shadow-lg">
+                        <h3 class="fw-bold mb-4">Secure Your Appointment</h3>
+                        <form id="booking-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control bg-light border-0 py-3" name="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control bg-light border-0 py-3" name="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control bg-light border-0 py-3" name="phone" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Date</label>
+                                    <input type="datetime-local" class="form-control bg-light border-0 py-3" name="appointment_date" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message / Symptoms</label>
+                                    <textarea class="form-control bg-light border-0 py-3" name="message" rows="4"></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary-custom w-100 py-3">Confirm Appointment</button>
+                                </div>
+                            </div>
+                            <div id="form-alert" class="mt-3" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="py-0">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.628236556386!2d-122.08374688469227!3d37.42199997982461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1614134423456!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row pb-5">
+                <div class="col-lg-4 mb-4">
+                    <a class="navbar-brand text-white mb-3 d-block" href="#">
+                        <i class="fa-solid fa-tooth text-light"></i> Dent<span class="text-info">AI</span>
+                    </a>
+                    <p class="text-secondary">Pioneering the future of dental healthcare.</p>
+                </div>
+                <div class="col-12 text-center text-secondary mt-3">
+                    &copy; 2026 DentAI Clinic.
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+      AOS.init();
+
+const form = document.getElementById('booking-form');
+const alertDiv = document.getElementById('form-alert');
+
+if (form) {
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        btn.innerText = 'Sending...';
+
+        setTimeout(() => {
+            alertDiv.className = 'alert alert-success';
+            alertDiv.innerHTML = 'Appointment Confirmed! We will contact you shortly.';
+            alertDiv.style.display = 'block';
+
+            form.reset();
+            btn.disabled = false;
+            btn.innerText = 'Confirm Appointment';
+        }, 1500);
+    });
+}
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - DentAI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa-solid fa-tooth fa-lg"></i> Dent<span>AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ai-dentist.html">Talk to AI</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="contact.html" class="btn btn-primary-custom">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="service-header text-center">
+        <div class="container" data-aos="fade-down">
+            <h1 class="display-4 fw-bold">Advanced Treatments</h1>
+            <p class="lead opacity-75">Precision dentistry powered by AI diagnostics.</p>
+        </div>
+    </header>
+
+    <!-- Service Categories -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Cosmetic -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfMU5KT-XaFWil7YeqNvGACQkgLXTbkffeAA&s" alt="Cosmetic" class="img-fluid rounded-4 shadow-sm float-anim">
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <div class="p-4">
+                        <span class="badge bg-info text-dark mb-2">Popular</span>
+                        <h2 class="mb-3">Cosmetic Dentistry</h2>
+                        <p class="text-muted">Achieve the perfect smile with our AI-designed treatment plans. We visualize your results before we even start.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Laser Teeth Whitening</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Porcelain Veneers</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Gum Contouring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Implants -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Implants" class="img-fluid rounded-4 shadow-sm">
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-4">
+                        <h2 class="mb-3">Dental Implants</h2>
+                        <p class="text-muted">Restore your smile's function and aesthetics with 3D-guided implant placement for maximum precision and minimal recovery time.</p>
+                        <a href="contact.html" class="btn btn-outline-primary rounded-pill mt-3">Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Transparent Pricing</h2>
+                <p class="text-muted">No hidden fees. What our AI quotes is what you pay.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="price-card text-center h-100" data-id="basic-hygiene" data-price="150">
+                        <h5>Basic Hygiene</h5>
+                        <div class="price-tag my-3">$150</div>
+                        <ul class="list-unstyled text-muted mb-4">
+                            <li>Checkup & Cleaning</li>
+                            <li>X-Rays included</li>
+                            <li>Fluoride Treatment</li>
+                        </ul>
+                        <button class="btn btn-secondary-custom w-100 add-to-cart">Choose</button>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="price-card text-center h-100" style="border: 2px solid var(--secondary-color); transform: scale(1.05);" data-id="whitening" data-price="299">
+                        <div class="badge bg-warning text-dark position-absolute top-0 start-50 translate-middle">Best Value</div>
+                        <h5>Whitening</h5>
+                        <div class="price-tag my-3">$299</div>
+                        <ul class="list-unstyled text-muted mb-4">
+                            <li>Laser Whitening</li>
+                            <li>Take-home Kit</li>
+                            <li>Sensitivity Relief</li>
+                        </ul>
+                        <button class="btn btn-primary-custom w-100 add-to-cart">Choose</button>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="price-card text-center h-100" data-id="emergency" data-price="199">
+                        <h5>Emergency</h5>
+                        <div class="price-tag my-3">$199</div>
+                        <ul class="list-unstyled text-muted mb-4">
+                            <li>Immediate Slot</li>
+                            <li>Pain Management</li>
+                            <li>X-Rays included</li>
+                        </ul>
+                        <button class="btn btn-secondary-custom w-100 add-to-cart">Choose</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- Cart Sidebar HTML -->
+<div class="cart-sidebar position-fixed top-0 end-0 bg-white shadow p-4" 
+     style="width:300px; height:100%; overflow-y:auto; z-index:1050; display:none;">
+    <button id="close-cart" class="btn btn-sm btn-danger position-absolute" 
+            style="top:10px; right:10px;">&times;</button>
+    <h4 class="mb-3">Your Cart</h4>
+    <div id="cart-items"></div>
+    <div id="cart-total" class="fw-bold mt-3 mb-3">Total: $0</div>
+    <button id="checkout" class="btn btn-primary-custom w-100">Book Now</button>
+</div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row pb-5">
+                <div class="col-lg-4 mb-4">
+                    <a class="navbar-brand text-white mb-3 d-block" href="#">
+                        <i class="fa-solid fa-tooth text-light"></i> Dent<span class="text-info">AI</span>
+                    </a>
+                    <p class="text-secondary">Pioneering the future of dental healthcare.</p>
+                </div>
+                <div class="col-12 text-center text-secondary mt-3">
+                    &copy; 2026 DentAI Clinic.
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+<script>
+AOS.init();
+
+const cartSidebar = document.querySelector('.cart-sidebar');
+
+// Check if X button already exists
+if(!cartSidebar.querySelector('.btn-close-cart')) {
+    const closeBtn = document.createElement('button');
+    closeBtn.innerHTML = '&times;';
+    closeBtn.className = 'btn btn-sm btn-danger position-absolute btn-close-cart';
+    closeBtn.style.top = '10px';
+    closeBtn.style.right = '10px';
+    closeBtn.addEventListener('click', () => {
+        cartSidebar.style.display = 'none';
+    });
+    cartSidebar.appendChild(closeBtn);
+}
+
+const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+// Save & Render
+function saveCart() {
+    localStorage.setItem('cart', JSON.stringify(cart));
+    renderCart();
+}
+
+function renderCart() {
+    const cartItems = document.getElementById('cart-items');
+    const cartTotal = document.getElementById('cart-total');
+    cartItems.innerHTML = '';
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        total += item.price * item.qty;
+        const div = document.createElement('div');
+        div.className = 'd-flex align-items-center justify-content-between mb-2';
+        div.innerHTML = `
+            <span>${item.name} ($${item.price})</span>
+            <span>
+                <button class="btn btn-sm btn-secondary me-1" onclick="updateQty(${index}, -1)">-</button>
+                ${item.qty}
+                <button class="btn btn-sm btn-secondary ms-1" onclick="updateQty(${index}, 1)">+</button>
+            </span>
+        `;
+        cartItems.appendChild(div);
+    });
+
+    cartTotal.innerText = `Total: $${total}`;
+}
+
+function updateQty(index, change) {
+    cart[index].qty += change;
+    if (cart[index].qty <= 0) cart.splice(index, 1);
+    saveCart();
+}
+
+// Add to Cart
+document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const card = btn.closest('.price-card');
+        const id = card.dataset.id;
+        const name = card.querySelector('h5').innerText;
+        const price = parseInt(card.dataset.price);
+
+        const existing = cart.find(i => i.id === id);
+        if (existing) {
+            existing.qty += 1;
+        } else {
+            cart.push({id, name, price, qty:1});
+        }
+        saveCart();
+        cartSidebar.style.display = 'block'; // open cart automatically
+    });
+});
+
+// Checkout / Book
+document.getElementById('checkout').addEventListener('click', () => {
+    if(cart.length === 0) return alert("Cart is empty!");
+    alert("Booked successfully!");
+    localStorage.removeItem('cart');
+    cart.length = 0;
+    renderCart();
+    cartSidebar.style.display = 'none'; // close cart after booking
+});
+
+// Initial render
+renderCart();
+</script>
+
+</body>
+</html>
